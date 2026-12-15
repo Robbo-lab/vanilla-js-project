@@ -59,4 +59,9 @@ Make sure GitHub Pages is enabled in your repository settings and set the source
 
 ## License
 
-This project is open-source and free to use.
+This project is licensed under the [MIT License](LICENSE). You may use, modify,
+and redistribute it, including commercially, provided you retain the copyright
+and licence notice.
+
+Third-party libraries and assets retain their respective licences. This licence
+applies to this repository, not to the external projects linked from the site.
