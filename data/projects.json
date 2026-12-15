@@ -360,5 +360,19 @@
       "public"
     ],
     "link": "https://github.com/NM-TAFE/civ-ipos-sessions"
+  },
+  {
+    "id": 154,
+    "name": "northstar-website",
+    "description": "Explore a fictional employee reference portal with searchable policies, procedures and guides, built using HTML, Bulma and JavaScript for classroom teaching and workplace scenarios.",
+    "date": "2026-06-25",
+    "category": "Web",
+    "tags": [
+      "JavaScript",
+      "HTML",
+      "Bulma",
+      "private"
+    ],
+    "link": "https://github.com/NM-TAFE/northstar-website"
   }
 ]
