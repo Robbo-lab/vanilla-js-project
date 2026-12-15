@@ -1,299 +1,364 @@
 [
   {
-    "id": 1,
-    "name": "snake-game",
-    "description": "Snake game code and activity to get students working with branches and forks",
-    "date": "2025-08-07",
+    "id": 149,
+    "name": "MyJamJar — Cloudflare frontend",
+    "description": "Open the MyJamJar project frontend hosted on Cloudflare Workers, providing a browser entry point for exploring the project management API through its web interface.",
+    "date": "2026-12-15",
+    "category": "MyJamJar API",
+    "tags": [
+      "myjamjar",
+      "Frontend",
+      "Cloudflare"
+    ],
+    "link": "https://nextjs-api-frontend.robbozinoz.workers.dev/projects/"
+  },
+  {
+    "id": 150,
+    "name": "MyJamJar — Vercel frontend",
+    "description": "Explore the MyJamJar frontend hosted on Vercel, a Next.js web application connected to the multitenant API for working with project management features directly online.",
+    "date": "2026-12-15",
+    "category": "MyJamJar API",
+    "tags": [
+      "myjamjar",
+      "Frontend",
+      "Next.js",
+      "Vercel"
+    ],
+    "link": "https://multitenant-api-nextjs.vercel.app/"
+  },
+  {
+    "id": 151,
+    "name": "MyJamJar — API documentation",
+    "description": "Read the MyJamJar version one project API documentation, providing a reference for developers connecting their applications to the project management service and its endpoints.",
+    "date": "2026-12-15",
+    "category": "MyJamJar API",
+    "tags": [
+      "myjamjar",
+      "API",
+      "Documentation"
+    ],
+    "link": "https://docs.myjamjar.com.au/my-jam-jar-v-1-project-management-api/projects"
+  },
+  {
+    "id": 152,
+    "name": "MyJamJar — Postman collection",
+    "description": "Open the MyJamJar Postman collection to explore API requests in a dedicated workspace, supporting development and testing of integrations with the project management service.",
+    "date": "2026-12-15",
+    "category": "MyJamJar API",
+    "tags": [
+      "myjamjar",
+      "API",
+      "Postman",
+      "Collection"
+    ],
+    "link": "https://lively-sunset-782333.postman.co/workspace/My-Workspace~61d38c22-f332-43d3-8b7b-8db2400f67a4/collection/30237461-15aa40a6-46e9-4398-94a9-4fb901b4aceb"
+  },
+  {
+    "id": 153,
+    "name": "MyJamJar — Postman documentation",
+    "description": "Browse the MyJamJar collection documentation in Postman, offering a companion reference for developers exploring API requests and building integrations with the project management service.",
+    "date": "2026-12-15",
+    "category": "MyJamJar API",
+    "tags": [
+      "myjamjar",
+      "API",
+      "Postman",
+      "Documentation"
+    ],
+    "link": "https://lively-sunset-782333.postman.co/workspace/61d38c22-f332-43d3-8b7b-8db2400f67a4/documentation/30237461-15aa40a6-46e9-4398-94a9-4fb901b4aceb"
+  },
+  {
+    "id": 40,
+    "name": "dip-ai-restapi-at2-J273356-copypaste-arch",
+    "description": "Learn unit conversion with Python, FastAPI and FastMCP, sharing reusable conversion functions across REST routes, MCP tools, resources and prompts through two server transports.",
+    "date": "2026-09-23",
     "category": "Programming",
-    "tags": ["Python", "Pygame", "Game Development"],
-    "link": "https://github.com/Robbo-lab/snake-game"
+    "tags": [
+      "Python",
+      "private"
+    ],
+    "link": "https://github.com/Robbo-lab/dip-ai-restapi-at2-J273356-copypaste-arch"
   },
   {
-    "id": 2,
-    "name": "session-3-test",
-    "description": "Test repo for branching",
-    "date": "2025-08-07",
-    "category": "Programming",
-    "tags": ["Git", "Version Control"],
-    "link": "https://github.com/Robbo-lab/session-3-test"
-  },
-  {
-    "id": 3,
-    "name": "NM-TAFE-jte-dip-advanced-sessions",
-    "description": "Advanced Diploma Sessions - Games & Intelligent Systems Cluster",
-    "date": "2025-07-31",
-    "category": "AI",
-    "tags": ["Python", "AI", "Game Development"],
-    "link": "https://github.com/Robbo-lab/NM-TAFE-jte-dip-advanced-sessions"
-  },
-  {
-    "id": 4,
-    "name": "session2-test",
-    "description": "This is the Iot test repo",
-    "date": "2025-07-31",
-    "category": "IoT",
-    "tags": ["IoT", "Python"],
-    "link": "https://github.com/Robbo-lab/session2-test"
-  },
-  {
-    "id": 5,
-    "name": "pwd_generator",
-    "description": "Test for IOT",
-    "date": "2025-07-24",
-    "category": "IoT",
-    "tags": ["Python", "Security", "IoT"],
-    "link": "https://github.com/Robbo-lab/pwd_generator"
-  },
-  {
-    "id": 6,
-    "name": "my-react-app",
-    "description": "My react application",
-    "date": "2025-07-03",
-    "category": "Web",
-    "tags": ["JavaScript", "React"],
-    "link": "https://github.com/Robbo-lab/my-react-app"
-  },
-  {
-    "id": 7,
-    "name": "AISS-ICTSS00120-2025S1",
-    "description": "Fork of original branch to be reused for the new AI with Python Skillset",
-    "date": "2025-07-01",
-    "category": "AI",
-    "tags": ["Python", "AI"],
-    "link": "https://github.com/Robbo-lab/AISS-ICTSS00120-2025S1"
-  },
-  {
-    "id": 8,
-    "name": "civ-ipos-project-ocrroo",
-    "description": "Base repo for validation and last minutes contributions to IPOS",
-    "date": "2025-06-27",
-    "category": "Web",
-    "tags": ["JavaScript", "Web Development"],
-    "link": "https://github.com/Robbo-lab/civ-ipos-project-ocrroo"
-  },
-  {
-    "id": 9,
-    "name": "vanilla-js-project",
-    "description": "Superfast vanilla js only site",
-    "date": "2025-06-15",
-    "category": "Web",
-    "tags": ["JavaScript"],
-    "link": "https://github.com/Robbo-lab/vanilla-js-project"
-  },
-  {
-    "id": 10,
-    "name": "civ-webbies-prep-start",
-    "description": "Starting repo for 3 week series.",
-    "date": "2025-06-11",
-    "category": "Web",
-    "tags": ["JavaScript", "Web Development"],
-    "link": "https://github.com/Robbo-lab/civ-webbies-prep-start"
-  },
-  {
-    "id": 11,
-    "name": "civ-dip-webbies-series",
-    "description": "Series of lesson to get civ webbies preparerd for dipl wep app",
-    "date": "2025-06-04",
-    "category": "Web",
-    "tags": ["JavaScript", "Web Development"],
-    "link": "https://github.com/Robbo-lab/civ-dip-webbies-series"
-  },
-  {
-    "id": 12,
-    "name": "skills-resolve-merge-conflicts",
-    "description": "My clone repository",
-    "date": "2025-05-06",
-    "category": "Programming",
-    "tags": ["Git", "Version Control"],
-    "link": "https://github.com/Robbo-lab/skills-resolve-merge-conflicts"
-  },
-  {
-    "id": 13,
-    "name": "tic_tac_toh_automation",
-    "description": "Repository to showcase basic automation and documentation on Github",
-    "date": "2025-03-25",
+    "id": 43,
+    "name": "contact-list-2026-s2-class-example",
+    "description": "Build a Laravel contact list through classroom examples, with development setup instructions, database migrations, factories and seeders supporting practical frontend application development and assessment.",
+    "date": "2026-08-03",
     "category": "Utilities",
-    "tags": ["Python", "Automation"],
-    "link": "https://github.com/Robbo-lab/tic_tac_toh_automation"
+    "tags": [
+      "Blade",
+      "public"
+    ],
+    "link": "https://github.com/NM-TAFE/contact-list-2026-s2-class-example"
   },
   {
-    "id": 14,
-    "name": "automated_testing_v1",
-    "description": "Repository to set up GitHub actions.",
-    "date": "2025-03-25",
-    "category": "Utilities",
-    "tags": ["GitHub Actions", "CI/CD"],
-    "link": "https://github.com/Robbo-lab/automated_testing_v1"
-  },
-  {
-    "id": 15,
-    "name": "tic_tac_toe_docs",
-    "description": "Sphinx Documentation on GH Pages",
-    "date": "2025-03-25",
-    "category": "Utilities",
-    "tags": ["Python", "Sphinx"],
-    "link": "https://github.com/Robbo-lab/tic_tac_toe_docs"
-  },
-  {
-    "id": 16,
-    "name": "intro-to-version-control-nmtafe",
-    "description": "",
-    "date": "2025-03-18",
-    "category": "Programming",
-    "tags": ["Git", "Version Control"],
-    "link": "https://github.com/Robbo-lab/intro-to-version-control-nmtafe"
-  },
-  {
-    "id": 17,
-    "name": "dip-web-app-react-app-final",
-    "description": "React app containing all of the compoenents from the class",
-    "date": "2024-11-14",
+    "id": 46,
+    "name": "dip-saas-bed-at2",
+    "description": "Explore a Laravel task API scaffold with Sanctum authentication, MongoDB storage, versioned endpoints and attachment routes, providing a starting point for backend integration assessments.",
+    "date": "2026-07-28",
     "category": "Web",
-    "tags": ["JavaScript", "React"],
-    "link": "https://github.com/Robbo-lab/dip-web-app-react-app-final"
+    "tags": [
+      "PHP",
+      "public"
+    ],
+    "link": "https://github.com/NM-TAFE/dip-saas-bed-at2"
+  },
+  {
+    "id": 47,
+    "name": "dip-saas-fed-at2",
+    "description": "Extend a Laravel contact list scaffold with authenticated contact management, practising database relationships, validation, ownership controls and automated testing for the frontend development assessment.",
+    "date": "2026-07-28",
+    "category": "Web",
+    "tags": [
+      "HTML",
+      "private"
+    ],
+    "link": "https://github.com/NM-TAFE/dip-saas-fed-at2"
+  },
+  {
+    "id": 48,
+    "name": "SaaS-BED-Notes",
+    "description": "Study SaaS backend development through session notes, practical exercises and supporting resources, including updated Docker environments and teaching materials organised for the current course.",
+    "date": "2026-07-21",
+    "category": "Web",
+    "tags": [
+      "Shell",
+      "public"
+    ],
+    "link": "https://github.com/Robbo-lab/SaaS-BED-Notes"
   },
   {
     "id": 18,
     "name": "spatie-permission-demo",
-    "description": "Diploma Front End Demo of Spatie installation",
+    "description": "Explore Laravel roles and permissions using Spatie, alongside article editing and reusable session messaging components that demonstrate practical application features for classroom development exercises.",
     "date": "2024-11-11",
     "category": "Web",
-    "tags": ["PHP", "Laravel"],
+    "tags": [
+      "PHP",
+      "Laravel",
+      "public"
+    ],
     "link": "https://github.com/Robbo-lab/spatie-permission-demo"
   },
   {
-    "id": 19,
-    "name": "next-saas-starter",
-    "description": "Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui.",
-    "date": "2024-10-19",
+    "id": 59,
+    "name": "robotics-systems-design",
+    "description": "Develop robotics skills through seventeen sessions of code examples and activities, using shared Maqueen and Raspberry Pi libraries alongside classroom resources for practical experimentation.",
+    "date": "2026-05-28",
+    "category": "Robotics",
+    "tags": [
+      "Python",
+      "huskylens",
+      "maqueen",
+      "robotics",
+      "public"
+    ],
+    "link": "https://github.com/NM-TAFE/robotics-systems-design"
+  },
+  {
+    "id": 61,
+    "name": "dip-web-app-at3-myjamjar",
+    "description": "Explore a Next.js frontend for the MyJamJar multitenant API, with user and project pages, configurable API connections and custom loading animations for classroom demonstrations.",
+    "date": "2026-05-19",
     "category": "Web",
-    "tags": ["JavaScript", "Next.js", "PostgreSQL"],
-    "link": "https://github.com/Robbo-lab/next-saas-starter"
+    "tags": [
+      "JavaScript",
+      "public"
+    ],
+    "link": "https://github.com/Robbo-lab/dip-web-app-at3-myjamjar"
   },
   {
-    "id": 20,
-    "name": "next-enterprise",
-    "description": "An enterprise-grade Next.js boilerplate for high-performance, maintainable apps.",
-    "date": "2024-10-09",
+    "id": 70,
+    "name": "mcp-cicd-test",
+    "description": "Experiment with a Python unit converter combining FastAPI and FastMCP, supported by tests, deployment configuration and a Gemini client for exploring AI tool integration.",
+    "date": "2026-04-29",
+    "category": "AI",
+    "tags": [
+      "Python",
+      "public"
+    ],
+    "link": "https://github.com/Robbo-lab/mcp-cicd-test"
+  },
+  {
+    "id": 71,
+    "name": "mcp-task-app",
+    "description": "Build task management integrations with FastAPI and FastMCP, combining database operations, MCP tools, resources and prompts with Gemini examples and automated checks for development.",
+    "date": "2026-04-24",
+    "category": "AI",
+    "tags": [
+      "Python",
+      "fastapi",
+      "mcp",
+      "nmtafe",
+      "public"
+    ],
+    "link": "https://github.com/Robbo-lab/mcp-task-app"
+  },
+  {
+    "id": 80,
+    "name": "dip-ai-rest-api-mcp-classes",
+    "description": "Learn REST APIs and MCP through classroom lecture materials, coding challenges and session examples, with development environment guidance and Git workflows for following updates.",
+    "date": "2026-02-02",
+    "category": "AI",
+    "tags": [
+      "Python",
+      "public"
+    ],
+    "link": "https://github.com/NM-TAFE/dip-ai-rest-api-mcp-classes"
+  },
+  {
+    "id": 81,
+    "name": "mcp-rest-api",
+    "description": "Start building MCP servers with FastAPI and Streamable HTTP, learning tools, resources and prompts through practical curl requests and Python clients for protocol exploration.",
+    "date": "2026-01-28",
+    "category": "AI",
+    "tags": [
+      "Python",
+      "public"
+    ],
+    "link": "https://github.com/Robbo-lab/mcp-rest-api"
+  },
+  {
+    "id": 99,
+    "name": "dip-web-app-at2",
+    "description": "Learn React from a manually configured starter, using Webpack and Babel to understand JSX compilation, application structure and development workflows for classes and assessments.",
+    "date": "2025-07-28",
     "category": "Web",
-    "tags": ["JavaScript", "Next.js"],
-    "link": "https://github.com/Robbo-lab/next-enterprise"
+    "tags": [
+      "JavaScript",
+      "public"
+    ],
+    "link": "https://github.com/NM-TAFE/dip-web-app-at2"
   },
   {
-    "id": 21,
-    "name": "SaaS-FED-Laravel-Learning",
-    "description": "Fork of Saas App",
-    "date": "2024-10-09",
+    "id": 111,
+    "name": "maqueen-library",
+    "description": "Explore Maqueen robotics with micro:bit libraries, HuskyLens vision exercises and Raspberry Pi companion scripts, supported by firmware utilities, classroom activities and practical teaching packs.",
+    "date": "2025-03-08",
+    "category": "Robotics",
+    "tags": [
+      "Python",
+      "computer-vision",
+      "huskylens",
+      "maqueen",
+      "robotics",
+      "yolo",
+      "private"
+    ],
+    "link": "https://github.com/Robbo-lab/maqueen-library"
+  },
+  {
+    "id": 124,
+    "name": "dip-web-app-nextjs-final",
+    "description": "Learn Next.js App Router development with Bulma, combining pages, layouts and API routes with NASA imagery, local JSON data and MongoDB integration for teaching.",
+    "date": "2024-10-31",
     "category": "Web",
-    "tags": ["PHP", "Laravel"],
-    "link": "https://github.com/Robbo-lab/ICT50220-SaaS-FED-Laravel-Learning-24S2"
+    "tags": [
+      "JavaScript",
+      "private"
+    ],
+    "link": "https://github.com/Robbo-lab/dip-web-app-nextjs-final"
   },
   {
-    "id": 22,
-    "name": "civ-ipos-github-activity",
-    "description": "Template repo for session 10 group collaboration activity",
-    "date": "2024-09-09",
+    "id": 17,
+    "name": "dip-web-app-react-final",
+    "description": "Explore a React teaching application with reusable components, browser navigation and NASA API integration, supported by linting, production builds and automated GitHub Pages deployment.",
+    "date": "2024-11-14",
     "category": "Web",
-    "tags": ["JavaScript", "Web Development"],
-    "link": "https://github.com/Robbo-lab/civ-ipos-github-activity"
+    "tags": [
+      "JavaScript",
+      "React",
+      "react-hooks",
+      "public"
+    ],
+    "link": "https://github.com/Robbo-lab/dip-web-app-react-final"
   },
   {
-    "id": 23,
-    "name": "div-wep-app-14-18",
-    "description": "",
-    "date": "2024-07-24",
+    "id": 6,
+    "name": "my-react-app",
+    "description": "Practise React application development with reusable components and interactive buttons, using a structured source directory, Webpack configuration and classroom examples of sharing and likes.",
+    "date": "2025-07-03",
     "category": "Web",
-    "tags": ["JavaScript", "Web Development"],
-    "link": "https://github.com/Robbo-lab/div-wep-app-14-18"
+    "tags": [
+      "JavaScript",
+      "React",
+      "public"
+    ],
+    "link": "https://github.com/Robbo-lab/my-react-app"
   },
   {
-    "id": 24,
-    "name": "dwa-assessment-3",
-    "description": "Final project in Web App Diploma cluster",
-    "date": "2024-07-19",
+    "id": 127,
+    "name": "civ-scoop-diff-stash-exercise",
+    "description": "Practise Git diffing and stashing through guided exercises, comparing changes, switching branches and resolving conflicts while learning how to preserve unfinished work during development.",
+    "date": "2024-08-27",
+    "category": "IoT",
+    "tags": [
+      "public"
+    ],
+    "link": "https://github.com/NM-TAFE/civ-scoop-diff-stash-exercise"
+  },
+  {
+    "id": 132,
+    "name": "dip-web-app-classes",
+    "description": "Study web application development through eighteen sessions of lecture materials, coding challenges and examples, with guidance for configuring tools and maintaining classroom repository forks.",
+    "date": "2024-06-17",
     "category": "Web",
-    "tags": ["JavaScript", "Web Development"],
-    "link": "https://github.com/Robbo-lab/div-web-application-development-assessment-3"
+    "tags": [
+      "JavaScript",
+      "public"
+    ],
+    "link": "https://github.com/NM-TAFE/dip-web-app-classes"
   },
   {
-    "id": 25,
-    "name": "algorithms",
-    "description": "Minimal examples of data structures and algorithms in Python",
-    "date": "2024-06-14",
-    "category": "Programming",
-    "tags": ["Python", "Algorithms"],
-    "link": "https://github.com/Robbo-lab/algorithms"
+    "id": 14,
+    "name": "automated_testing_v1",
+    "description": "Learn automated Python testing with GitHub Actions, using example functions and tests alongside workflows that separate checks and exercise multiple Python versions during integration.",
+    "date": "2025-03-25",
+    "category": "Utilities",
+    "tags": [
+      "GitHub Actions",
+      "CI/CD",
+      "Python",
+      "public"
+    ],
+    "link": "https://github.com/Robbo-lab/automated_testing_v1"
   },
   {
-    "id": 26,
-    "name": "Intro-to-Version-Control",
-    "description": "Notes and exercises on Version Control",
-    "date": "2024-03-26",
-    "category": "Programming",
-    "tags": ["Git", "Version Control"],
-    "link": "https://github.com/Robbo-lab/Intro-to-Version-Control"
-  },
-  {
-    "id": 27,
-    "name": "PyTestingExample",
-    "description": "This is a simple example Repository for a PyTest on github.",
-    "date": "2023-11-08",
-    "category": "Programming",
-    "tags": ["Python", "PyTest"],
-    "link": "https://github.com/Robbo-lab/PyTestingExample"
-  },
-  {
-    "id": 28,
-    "name": "civ-ipos-sessions",
-    "description": "Provides a complement to Blackboard sessions and in class demonstrations and practical activities.",
-    "date": "2023-10-13",
+    "id": 138,
+    "name": "civ-web-tech-portfolio",
+    "description": "Organise a web technologies portfolio across three assessment phases, with shared assets, evidence folders and Git guidance supporting staged development and submission of coursework.",
+    "date": "2024-02-02",
     "category": "Web",
-    "tags": ["JavaScript", "Web Development"],
-    "link": "https://github.com/Robbo-lab/civ-ipos-sessions"
+    "tags": [
+      "HTML",
+      "private"
+    ],
+    "link": "https://github.com/NM-TAFE/civ-web-tech-portfolio"
   },
   {
-    "id": 29,
-    "name": "pygame_v1",
-    "description": "Pygame trial for class",
-    "date": "2023-10-06",
-    "category": "Programming",
-    "tags": ["Python", "Pygame", "Game Development"],
-    "link": "https://github.com/Robbo-lab/pygame_v1"
-  },
-  {
-    "id": 30,
-    "name": "heroicons-ui",
-    "description": "",
-    "date": "2019-12-23",
+    "id": 139,
+    "name": "civ-web-technologies-classes",
+    "description": "Follow Certificate IV web technologies lessons through session folders and classroom examples, with Git guidance for forking the repository and incorporating teaching updates locally.",
+    "date": "2024-02-02",
     "category": "Web",
-    "tags": ["JavaScript", "UI Icons"],
-    "link": "https://github.com/Robbo-lab/heroicons-ui"
+    "tags": [
+      "HTML",
+      "public"
+    ],
+    "link": "https://github.com/NM-TAFE/civ-web-technologies-classes"
   },
   {
     "id": 31,
     "name": "civ-ipos-sessions",
-    "description": "Provides a complement to Blackboard sessions and in class demonstrations and practical activities.",
+    "description": "Follow IPOS classroom demonstrations and practical activities through weekly materials, assessment resources and supporting examples, with Git guidance for keeping personal repository forks updated.",
     "date": "2025-01-29",
     "category": "Web",
-    "tags": ["JavaScript", "Web Development"],
+    "tags": [
+      "JavaScript",
+      "Web Development",
+      "Python",
+      "public"
+    ],
     "link": "https://github.com/NM-TAFE/civ-ipos-sessions"
-  },
-  {
-    "id": 32,
-    "name": "civ-js-api-test",
-    "description": "Test bed for JS/React/Next JS API usage for CIV and Dip Front End.",
-    "date": "2024-07-31",
-    "category": "Web",
-    "tags": ["JavaScript", "React", "Next.js"],
-    "link": "https://github.com/NM-TAFE/civ-js-api-test"
-  },
-  {
-    "id": 33,
-    "name": "dip-project-ocrroo",
-    "description": "OCR project repository (public template).",
-    "date": "2024-05-21",
-    "category": "Data Science",
-    "tags": ["JavaScript", "Web Development"],
-    "link": "https://github.com/NM-TAFE/dip-project-ocrroo"
   }
 ]

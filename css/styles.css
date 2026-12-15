@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-body {
-  font-family: 'Segoe UI', sans-serif;
-=======
 html,
 body {
   height: 100%;
@@ -25,7 +21,6 @@ main {
   transition: box-shadow 0.2s ease;
 }
 .project-card:hover {
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
@@ -39,8 +34,33 @@ main {
 }
 
 /* Ensure all card heights are the same */
+#projectContainer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-auto-rows: 1fr;
+}
+
+#projectContainer > .column {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+}
+
+@media screen and (min-width: 769px) {
+  #projectContainer {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  #projectContainer {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 .project-card {
-  height: 100%;
+  width: 100%;
+  min-width: 0;
   display: flex;
   flex-direction: column;
 }

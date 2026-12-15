@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -7,10 +7,7 @@
     <link rel="stylesheet" href="css/reset.css" />
     <link rel="stylesheet" href="css/bulma.min.css" />
     <link rel="stylesheet" href="css/styles.css" />
-    <link
-      rel="stylesheet"
-      href="css/all.min.css"
-    />
+    <link rel="stylesheet" href="css/all.min.css" />
   </head>
   <body
     class="has-background-white is-flex is-flex-direction-column min-vh-100"
@@ -51,6 +48,57 @@
 
     <main class="section is-flex-grow-1">
       <div class="container">
+        <section class="mb-6" aria-labelledby="deployedSitesTitle">
+          <h2 id="deployedSitesTitle" class="title is-4 has-text-info">
+            Deployed sites
+          </h2>
+          <p class="mb-3">Explore my live applications.</p>
+          <div class="buttons">
+            <a
+              class="button is-info is-outlined"
+              href="https://cobbled.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Cobbled</a
+            >
+            <a
+              class="button is-info is-outlined"
+              href="http://209.38.85.98/admin/login"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GoGYmmi admin login</a
+            >
+            <a
+              class="button is-info is-outlined"
+              href="https://dip-web-app-react-app-final.pages.dev/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Diploma Web App — React</a
+            >
+            <a
+              class="button is-info is-outlined"
+              href="https://dip-web-app-nextjs-final.robbozinoz.workers.dev/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Diploma Web App — Next.js</a
+            >
+            <a
+              class="button is-info is-outlined"
+              href="https://nextjs-api-frontend.robbozinoz.workers.dev/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >MyJamJar — Cloudflare frontend</a
+            >
+            <a
+              class="button is-info is-outlined"
+              href="https://multitenant-api-nextjs.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >MyJamJar — Vercel frontend</a
+            >
+          </div>
+        </section>
+        <h2 class="title is-4 has-text-info">Projects and resources</h2>
         <form class="field has-addons mb-3" role="search">
           <div class="control is-expanded">
             <input
@@ -68,6 +116,7 @@
               >
               <select id="categoryFilter" name="category">
                 <option value="">All Categories</option>
+                <option value="MyJamJar API">MyJamJar API</option>
                 <option value="Web">Web</option>
                 <option value="Programming">Programming</option>
                 <option value="AI">AI</option>
@@ -106,7 +155,10 @@
           </div>
         </nav>
 
-        <section id="projectContainer" class="columns is-mobile is-multiline mt-4">
+        <section
+          id="projectContainer"
+          class="columns is-mobile is-multiline mt-4"
+        >
           <!-- Projects Here -->
         </section>
       </div>
@@ -159,7 +211,7 @@
           this.innerHTML = `
         <div class="is-flex is-justify-content-center is-align-items-center py-3">
           <a
-            href="https://portfolio.room5.au"
+            href="https://room5-site.robbozinoz.workers.dev/"
             class="mx-3 has-text-light"
             aria-label="Portfolio"
             title="Go to Portfolio"
@@ -172,7 +224,7 @@
           </a>
 
           <a
-            href="http://192.168.0.11:19999"
+            href="/user-dashboard"
             class="mx-3 has-text-light"
             aria-label="Dashboard"
             title="Go to Dashboard"
@@ -185,7 +237,7 @@
           </a>
 
           <a
-            href="http://192.168.0.11:5000"
+            href="https://github.com/Robbozinoz"
             class="mx-3 has-text-light"
             aria-label="Project"
             title="Go to Project"

@@ -31,7 +31,7 @@ export function renderProjects(projects) {
     const isFavourite = favourites.includes(project.id);
 
     card.innerHTML = `
-      <div class="is-flex is-justify-content-space-between is-align-items-start>
+      <div class="is-flex is-justify-content-space-between is-align-items-start">
         <h2 class="title is-5 mb-2 project-title">${project.name}</h2>
         <button class="button is-small favourite-toggle ${
           isFavourite ? "is-warning" : "is-light"
@@ -44,7 +44,7 @@ export function renderProjects(projects) {
           <strong class="has-text-grey">Category:</strong> ${project.category}
         </p>
         <p>${project.description}</p>
-        <span class="has-text-grey-light is-size-7">read more...<span>
+        <span class="has-text-grey-light is-size-7">read more...</span>
       </div>
       <div class="tags mt-3">
         ${project.tags
@@ -113,7 +113,7 @@ export function addProjectModals(projects) {
       "is-justify-content-flex-end"
     );
     modalFooter.innerHTML = `
-      <a href="${project.link}" class="button is-info is-light" target="_blank">Visit Project</a>
+      <a href="${project.link}" class="button is-success is-medium has-text-weight-bold" target="_blank">Visit Project</a>
     `;
 
     modal.classList.add("is-active");
