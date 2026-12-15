@@ -73,6 +73,6 @@ main {
   word-wrap: break-word;
   overflow-wrap: break-word;
   white-space: normal;
-  max-width: 85%;   /* keeps it off the icon */
+  max-width: 85%; /* keeps it off the icon */
   line-height: 1.2;
 }

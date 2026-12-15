@@ -1,11 +1,11 @@
 # Vanilla JS Landing Page
 
-This is a high-performance, module-first landing page built with vanilla JavaScript and Bulma CSS. It showcases your projects using dynamic data rendering and client-side filtering, sorting, and modal interaction.
+This is a high-performance, module-first landing page built with vanilla JavaScript and Bulma CSS. It showcases projects using dynamic data rendering and client-side filtering, sorting, and modal interaction.
 
 ## Features
 
-- ⚙️ Built with modern ES6 modules
-- 🧩 Bulma CSS styling for responsive, minimal UI
+- Built with modern ES6 modules
+- Bulma CSS styling for responsive, minimal UI
 - Displays 12 sample project cards from a flat JSON file
 - Search filter and category filter
 - Sort by name or date
@@ -60,4 +60,3 @@ Make sure GitHub Pages is enabled in your repository settings and set the source
 ## License
 
 This project is open-source and free to use.
-John Robertson 2025
