@@ -5,11 +5,7 @@
     "description": "Open the MyJamJar project frontend hosted on Cloudflare Workers, providing a browser entry point for exploring the project management API through its web interface.",
     "date": "2026-12-15",
     "category": "MyJamJar API",
-    "tags": [
-      "myjamjar",
-      "Frontend",
-      "Cloudflare"
-    ],
+    "tags": ["myjamjar", "Frontend", "Cloudflare"],
     "link": "https://nextjs-api-frontend.robbozinoz.workers.dev/projects/"
   },
   {
@@ -18,12 +14,7 @@
     "description": "Explore the MyJamJar frontend hosted on Vercel, a Next.js web application connected to the multitenant API for working with project management features directly online.",
     "date": "2026-12-15",
     "category": "MyJamJar API",
-    "tags": [
-      "myjamjar",
-      "Frontend",
-      "Next.js",
-      "Vercel"
-    ],
+    "tags": ["myjamjar", "Frontend", "Next.js", "Vercel"],
     "link": "https://multitenant-api-nextjs.vercel.app/"
   },
   {
@@ -32,11 +23,7 @@
     "description": "Read the MyJamJar version one project API documentation, providing a reference for developers connecting their applications to the project management service and its endpoints.",
     "date": "2026-12-15",
     "category": "MyJamJar API",
-    "tags": [
-      "myjamjar",
-      "API",
-      "Documentation"
-    ],
+    "tags": ["myjamjar", "API", "Documentation"],
     "link": "https://docs.myjamjar.com.au/my-jam-jar-v-1-project-management-api/projects"
   },
   {
@@ -45,12 +32,7 @@
     "description": "Open the MyJamJar Postman collection to explore API requests in a dedicated workspace, supporting development and testing of integrations with the project management service.",
     "date": "2026-12-15",
     "category": "MyJamJar API",
-    "tags": [
-      "myjamjar",
-      "API",
-      "Postman",
-      "Collection"
-    ],
+    "tags": ["myjamjar", "API", "Postman", "Collection"],
     "link": "https://lively-sunset-782333.postman.co/workspace/My-Workspace~61d38c22-f332-43d3-8b7b-8db2400f67a4/collection/30237461-15aa40a6-46e9-4398-94a9-4fb901b4aceb"
   },
   {
@@ -59,12 +41,7 @@
     "description": "Browse the MyJamJar collection documentation in Postman, offering a companion reference for developers exploring API requests and building integrations with the project management service.",
     "date": "2026-12-15",
     "category": "MyJamJar API",
-    "tags": [
-      "myjamjar",
-      "API",
-      "Postman",
-      "Documentation"
-    ],
+    "tags": ["myjamjar", "API", "Postman", "Documentation"],
     "link": "https://lively-sunset-782333.postman.co/workspace/61d38c22-f332-43d3-8b7b-8db2400f67a4/documentation/30237461-15aa40a6-46e9-4398-94a9-4fb901b4aceb"
   },
   {
@@ -73,10 +50,7 @@
     "description": "Learn unit conversion with Python, FastAPI and FastMCP, sharing reusable conversion functions across REST routes, MCP tools, resources and prompts through two server transports.",
     "date": "2026-09-23",
     "category": "Programming",
-    "tags": [
-      "Python",
-      "private"
-    ],
+    "tags": ["Python", "private"],
     "link": "https://github.com/Robbo-lab/dip-ai-restapi-at2-J273356-copypaste-arch"
   },
   {
@@ -85,10 +59,7 @@
     "description": "Build a Laravel contact list through classroom examples, with development setup instructions, database migrations, factories and seeders supporting practical frontend application development and assessment.",
     "date": "2026-08-03",
     "category": "Utilities",
-    "tags": [
-      "Blade",
-      "public"
-    ],
+    "tags": ["Blade", "public"],
     "link": "https://github.com/NM-TAFE/contact-list-2026-s2-class-example"
   },
   {
@@ -97,10 +68,7 @@
     "description": "Explore a Laravel task API scaffold with Sanctum authentication, MongoDB storage, versioned endpoints and attachment routes, providing a starting point for backend integration assessments.",
     "date": "2026-07-28",
     "category": "Web",
-    "tags": [
-      "PHP",
-      "public"
-    ],
+    "tags": ["PHP", "public"],
     "link": "https://github.com/NM-TAFE/dip-saas-bed-at2"
   },
   {
@@ -109,10 +77,7 @@
     "description": "Extend a Laravel contact list scaffold with authenticated contact management, practising database relationships, validation, ownership controls and automated testing for the frontend development assessment.",
     "date": "2026-07-28",
     "category": "Web",
-    "tags": [
-      "HTML",
-      "private"
-    ],
+    "tags": ["HTML", "private"],
     "link": "https://github.com/NM-TAFE/dip-saas-fed-at2"
   },
   {
@@ -121,10 +86,7 @@
     "description": "Study SaaS backend development through session notes, practical exercises and supporting resources, including updated Docker environments and teaching materials organised for the current course.",
     "date": "2026-07-21",
     "category": "Web",
-    "tags": [
-      "Shell",
-      "public"
-    ],
+    "tags": ["Shell", "public"],
     "link": "https://github.com/Robbo-lab/SaaS-BED-Notes"
   },
   {
@@ -133,11 +95,7 @@
     "description": "Explore Laravel roles and permissions using Spatie, alongside article editing and reusable session messaging components that demonstrate practical application features for classroom development exercises.",
     "date": "2024-11-11",
     "category": "Web",
-    "tags": [
-      "PHP",
-      "Laravel",
-      "public"
-    ],
+    "tags": ["PHP", "Laravel", "public"],
     "link": "https://github.com/Robbo-lab/spatie-permission-demo"
   },
   {
@@ -146,13 +104,7 @@
     "description": "Develop robotics skills through seventeen sessions of code examples and activities, using shared Maqueen and Raspberry Pi libraries alongside classroom resources for practical experimentation.",
     "date": "2026-05-28",
     "category": "Robotics",
-    "tags": [
-      "Python",
-      "huskylens",
-      "maqueen",
-      "robotics",
-      "public"
-    ],
+    "tags": ["Python", "huskylens", "maqueen", "robotics", "public"],
     "link": "https://github.com/NM-TAFE/robotics-systems-design"
   },
   {
@@ -161,10 +113,7 @@
     "description": "Explore a Next.js frontend for the MyJamJar multitenant API, with user and project pages, configurable API connections and custom loading animations for classroom demonstrations.",
     "date": "2026-05-19",
     "category": "Web",
-    "tags": [
-      "JavaScript",
-      "public"
-    ],
+    "tags": ["JavaScript", "public"],
     "link": "https://github.com/Robbo-lab/dip-web-app-at3-myjamjar"
   },
   {
@@ -173,10 +122,7 @@
     "description": "Experiment with a Python unit converter combining FastAPI and FastMCP, supported by tests, deployment configuration and a Gemini client for exploring AI tool integration.",
     "date": "2026-04-29",
     "category": "AI",
-    "tags": [
-      "Python",
-      "public"
-    ],
+    "tags": ["Python", "public"],
     "link": "https://github.com/Robbo-lab/mcp-cicd-test"
   },
   {
@@ -185,13 +131,7 @@
     "description": "Build task management integrations with FastAPI and FastMCP, combining database operations, MCP tools, resources and prompts with Gemini examples and automated checks for development.",
     "date": "2026-04-24",
     "category": "AI",
-    "tags": [
-      "Python",
-      "fastapi",
-      "mcp",
-      "nmtafe",
-      "public"
-    ],
+    "tags": ["Python", "fastapi", "mcp", "nmtafe", "public"],
     "link": "https://github.com/Robbo-lab/mcp-task-app"
   },
   {
@@ -200,10 +140,7 @@
     "description": "Learn REST APIs and MCP through classroom lecture materials, coding challenges and session examples, with development environment guidance and Git workflows for following updates.",
     "date": "2026-02-02",
     "category": "AI",
-    "tags": [
-      "Python",
-      "public"
-    ],
+    "tags": ["Python", "public"],
     "link": "https://github.com/NM-TAFE/dip-ai-rest-api-mcp-classes"
   },
   {
@@ -212,10 +149,7 @@
     "description": "Start building MCP servers with FastAPI and Streamable HTTP, learning tools, resources and prompts through practical curl requests and Python clients for protocol exploration.",
     "date": "2026-01-28",
     "category": "AI",
-    "tags": [
-      "Python",
-      "public"
-    ],
+    "tags": ["Python", "public"],
     "link": "https://github.com/Robbo-lab/mcp-rest-api"
   },
   {
@@ -224,10 +158,7 @@
     "description": "Learn React from a manually configured starter, using Webpack and Babel to understand JSX compilation, application structure and development workflows for classes and assessments.",
     "date": "2025-07-28",
     "category": "Web",
-    "tags": [
-      "JavaScript",
-      "public"
-    ],
+    "tags": ["JavaScript", "public"],
     "link": "https://github.com/NM-TAFE/dip-web-app-at2"
   },
   {
@@ -253,10 +184,7 @@
     "description": "Learn Next.js App Router development with Bulma, combining pages, layouts and API routes with NASA imagery, local JSON data and MongoDB integration for teaching.",
     "date": "2024-10-31",
     "category": "Web",
-    "tags": [
-      "JavaScript",
-      "private"
-    ],
+    "tags": ["JavaScript", "private"],
     "link": "https://github.com/Robbo-lab/dip-web-app-nextjs-final"
   },
   {
@@ -265,12 +193,7 @@
     "description": "Explore a React teaching application with reusable components, browser navigation and NASA API integration, supported by linting, production builds and automated GitHub Pages deployment.",
     "date": "2024-11-14",
     "category": "Web",
-    "tags": [
-      "JavaScript",
-      "React",
-      "react-hooks",
-      "public"
-    ],
+    "tags": ["JavaScript", "React", "react-hooks", "public"],
     "link": "https://github.com/Robbo-lab/dip-web-app-react-final"
   },
   {
@@ -279,11 +202,7 @@
     "description": "Practise React application development with reusable components and interactive buttons, using a structured source directory, Webpack configuration and classroom examples of sharing and likes.",
     "date": "2025-07-03",
     "category": "Web",
-    "tags": [
-      "JavaScript",
-      "React",
-      "public"
-    ],
+    "tags": ["JavaScript", "React", "public"],
     "link": "https://github.com/Robbo-lab/my-react-app"
   },
   {
@@ -292,9 +211,7 @@
     "description": "Practise Git diffing and stashing through guided exercises, comparing changes, switching branches and resolving conflicts while learning how to preserve unfinished work during development.",
     "date": "2024-08-27",
     "category": "IoT",
-    "tags": [
-      "public"
-    ],
+    "tags": ["public"],
     "link": "https://github.com/NM-TAFE/civ-scoop-diff-stash-exercise"
   },
   {
@@ -303,10 +220,7 @@
     "description": "Study web application development through eighteen sessions of lecture materials, coding challenges and examples, with guidance for configuring tools and maintaining classroom repository forks.",
     "date": "2024-06-17",
     "category": "Web",
-    "tags": [
-      "JavaScript",
-      "public"
-    ],
+    "tags": ["JavaScript", "public"],
     "link": "https://github.com/NM-TAFE/dip-web-app-classes"
   },
   {
@@ -315,12 +229,7 @@
     "description": "Learn automated Python testing with GitHub Actions, using example functions and tests alongside workflows that separate checks and exercise multiple Python versions during integration.",
     "date": "2025-03-25",
     "category": "Utilities",
-    "tags": [
-      "GitHub Actions",
-      "CI/CD",
-      "Python",
-      "public"
-    ],
+    "tags": ["GitHub Actions", "CI/CD", "Python", "public"],
     "link": "https://github.com/Robbo-lab/automated_testing_v1"
   },
   {
@@ -329,10 +238,7 @@
     "description": "Organise a web technologies portfolio across three assessment phases, with shared assets, evidence folders and Git guidance supporting staged development and submission of coursework.",
     "date": "2024-02-02",
     "category": "Web",
-    "tags": [
-      "HTML",
-      "private"
-    ],
+    "tags": ["HTML", "private"],
     "link": "https://github.com/NM-TAFE/civ-web-tech-portfolio"
   },
   {
@@ -341,10 +247,7 @@
     "description": "Follow Certificate IV web technologies lessons through session folders and classroom examples, with Git guidance for forking the repository and incorporating teaching updates locally.",
     "date": "2024-02-02",
     "category": "Web",
-    "tags": [
-      "HTML",
-      "public"
-    ],
+    "tags": ["HTML", "public"],
     "link": "https://github.com/NM-TAFE/civ-web-technologies-classes"
   },
   {
@@ -353,12 +256,7 @@
     "description": "Follow IPOS classroom demonstrations and practical activities through weekly materials, assessment resources and supporting examples, with Git guidance for keeping personal repository forks updated.",
     "date": "2025-01-29",
     "category": "Web",
-    "tags": [
-      "JavaScript",
-      "Web Development",
-      "Python",
-      "public"
-    ],
+    "tags": ["JavaScript", "Web Development", "Python", "public"],
     "link": "https://github.com/NM-TAFE/civ-ipos-sessions"
   },
   {
@@ -367,12 +265,49 @@
     "description": "Explore a fictional employee reference portal with searchable policies, procedures and guides, built using HTML, Bulma and JavaScript for classroom teaching and workplace scenarios.",
     "date": "2026-06-25",
     "category": "Web",
+    "tags": ["JavaScript", "HTML", "Bulma", "private"],
+    "link": "https://nm-tafe.github.io/northstar-website/"
+  },
+  {
+    "id": 155,
+    "name": "saas-bed-task-api",
+    "description": "Explore a Laravel task API scaffold with MongoDB storage, Sanctum authentication and versioned endpoints for managing tasks and attachments while learning backend integration patterns.",
+    "date": "2026-07-29",
+    "category": "Web",
+    "tags": ["PHP", "Laravel", "MongoDB", "REST API", "Sanctum", "public"],
+    "link": "https://github.com/NM-TAFE/saas-bed-task-api"
+  },
+  {
+    "id": 156,
+    "name": "github-repo-manager",
+    "description": "Manage teaching repositories through Streamlit, with bulk archiving, deletion, cloning and template creation, student invitations and commit reviews supporting administration of GitHub classroom workflows.",
+    "date": "2024-12-06",
+    "category": "Utilities",
+    "tags": ["Python", "Streamlit", "GitHub API", "Automation", "private"],
+    "link": "https://github.com/NM-TAFE/github-repo-manager"
+  },
+  {
+    "id": 157,
+    "name": "pin-civ-ipos-por1-preview",
+    "description": "Practise refactoring a Python tic-tac-toe game into modules and classes, using structured folders, tests and a two-dimensional board to develop maintainable code for assessment.",
+    "date": "2024-02-14",
+    "category": "Programming",
     "tags": [
-      "JavaScript",
-      "HTML",
-      "Bulma",
-      "private"
+      "Python",
+      "Refactoring",
+      "Unit Testing",
+      "Game Development",
+      "public"
     ],
-    "link": "https://github.com/NM-TAFE/northstar-website"
+    "link": "https://github.com/NM-TAFE/pin-civ-ipos-por1-preview"
+  },
+  {
+    "id": 158,
+    "name": "dip-web-app-formative",
+    "description": "Refactor a JavaScript application into reusable modules and a Post class, separating event handling from DOM updates while practising code organisation for web development.",
+    "date": "2024-06-27",
+    "category": "Web",
+    "tags": ["JavaScript", "ES Modules", "DOM", "Refactoring", "private"],
+    "link": "https://github.com/NM-TAFE/dip-web-app-formative"
   }
 ]
